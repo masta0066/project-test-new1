@@ -10,6 +10,10 @@ import java.util.Scanner;
  * Точка входа
  */
 
+/**
+ * Новая точка входа
+ */
+
 public class StartConsole {
 
     public static void main(String[] args) {
